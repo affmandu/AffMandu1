@@ -1,5 +1,7 @@
 import { Suspense, lazy } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
+import { Analytics as VercelAnalytics } from '@vercel/analytics/react'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 import Layout from './components/Layout.jsx'
 import AnalyticsTracker from './components/AnalyticsTracker.jsx'
 import DataState from './components/DataState.jsx'
@@ -56,6 +58,8 @@ function App() {
   return (
     <Layout>
       <AnalyticsTracker />
+      <VercelAnalytics />
+      <SpeedInsights />
       <RouteErrorBoundary resetKey={`${location.pathname}${location.search}`}>
         <Suspense fallback={suspenseFallback}>
           <Routes>

@@ -24,7 +24,7 @@ function ContactPage() {
           <h3>
             <Mail size={16} /> General contact
           </h3>
-          <p>Email: <a href="mailto:hello@affmandu.com">hello@affmandu.com</a></p>
+          <p>Email: <a href="mailto:hi@affmandu.com">hi@affmandu.com</a></p>
           <p>We usually respond within 2 business days.</p>
         </article>
 
@@ -33,7 +33,7 @@ function ContactPage() {
             <MessageSquare size={16} /> Listing corrections
           </h3>
           <p>Include the page URL and exact correction needed for quicker processing.</p>
-          <p>Use: <a href="mailto:listings@affmandu.com">listings@affmandu.com</a></p>
+          <p>Use: <a href="mailto:hi@affmandu.com">hi@affmandu.com</a></p>
         </article>
       </section>
 
@@ -44,7 +44,7 @@ function ContactPage() {
         <p>
           For legal/privacy concerns, review our <Link to="/privacy-policy">Privacy Policy</Link> and{' '}
           <Link to="/terms-and-conditions">Terms and Conditions</Link>, then contact us via{' '}
-          <a href="mailto:legal@affmandu.com">legal@affmandu.com</a>.
+          <a href="mailto:hi@affmandu.com">hi@affmandu.com</a>.
         </p>
       </section>
     </div>
