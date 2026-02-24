@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">AffMandu - Affiliate Programs Directory</title>
+  <desc id="desc">Discover affiliate networks and in-house programs by category, brand, and payout model.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f4efe5"/>
+      <stop offset="100%" stop-color="#f0e2d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="80" y="80" width="1040" height="470" rx="26" fill="#ffffff" fill-opacity="0.86"/>
+  <text x="140" y="240" fill="#121012" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="76">AffMandu</text>
+  <text x="140" y="314" fill="#3d352f" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="40">Affiliate Programs Directory</text>
+  <text x="140" y="392" fill="#5f544c" font-family="Segoe UI, Arial, sans-serif" font-weight="400" font-size="30">Networks, in-house programs, payouts, and categories in one place.</text>
+</svg>
